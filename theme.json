@@ -1,0 +1,48 @@
+{
+  "name": "Variable Lite",
+  "version": "1.0.0",
+  "description": "ثيم متجر سلة بسيط وأنيق - نسخة تجريبية من Variable",
+  "author": {
+    "name": "Saleh Al-Anazi",
+    "email": "saleh@variable.com"
+  },
+  "support": {
+    "email": "support@variable.com",
+    "website": "https://variable.com"
+  },
+  "preview": {
+    "desktop": "images/preview-desktop.png",
+    "mobile": "images/preview-mobile.png"
+  },
+  "customizer": [
+    {
+      "key": "primary_color",
+      "type": "color",
+      "title": "اللون الأساسي",
+      "description": "اختر اللون الأساسي للثيم",
+      "default": "#3B82F6"
+    },
+    {
+      "key": "logo_image",
+      "type": "image",
+      "title": "شعار المتجر",
+      "description": "رفع شعار المتجر",
+      "default": ""
+    },
+    {
+      "key": "banner_text",
+      "type": "text",
+      "title": "نص البانر الترحيبي",
+      "description": "النص الذي يظهر في البانر الرئيسي",
+      "default": "مرحباً بك في متجرنا"
+    },
+    {
+      "key": "banner_subtitle",
+      "type": "textarea",
+      "title": "النص الفرعي للبانر",
+      "description": "وصف قصير يظهر أسفل العنوان الرئيسي",
+      "default": "اكتشف منتجاتنا الرائعة واستمتع بتجربة تسوق مميزة"
+    }
+  ]
+}
+
